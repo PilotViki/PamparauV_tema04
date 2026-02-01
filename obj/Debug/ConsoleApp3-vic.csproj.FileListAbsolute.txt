@@ -1,0 +1,2 @@
+/Users/pamparauvictor/Desktop/PamparauV_tema04-laborator/obj/Debug/ConsoleApp3-vic.csproj.AssemblyReference.cache
+/Users/pamparauvictor/Desktop/PamparauV_tema04-laborator/obj/Debug/ConsoleApp3-vic.csproj.CoreCompileInputs.cache
